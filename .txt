@@ -1,0 +1,29 @@
+Tasks
+1. Load the dataset and perform EDA.
+2. Check missing values and outliers.
+3. Visualize trend and seasonality using time-series decomposition.
+4. Check stationarity using ADF and KPSS tests.
+5. Apply differencing or transformations if required.
+6. Analyze ACF and PACF plots.
+7. Build ARIMA and SARIMA models.
+8. Build an ETS or Prophet model.
+9. Compare models using AIC and BIC where applicable.
+10. Perform residual diagnostics using the Ljung-Box test.
+11. Evaluate forecasting performance using MAE, RMSE and MAPE.
+12. Explain which model you would select and why.
+
+
+Reviewer challenge questions
+- What happens if your time series is non-stationary?
+- Why shouldn't you randomly split time-series data?
+- What if ADF says stationary but KPSS says non-stationary?
+- What if Ljung-Box gives a p-value of 0.01?
+- What if AIC selects one model but BIC selects another?
+- What if your training error is low but testing error is high?
+- How would you handle missing dates?
+- How would you incorporate price, discount and visits into an LSTM?
+- How would you forecast multiple products using one global LSTM?
+
+Univariate forecasting using ARIMA, SARIMA and Prophet.
+Prophet with calendar-based regressors.
+Prophet with external weather regressors, if you find suitable historical and future weather data.
